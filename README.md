@@ -97,6 +97,7 @@ Create in Public-1A
 
 Attach Elastic IP
 
+
 NAT-1B
 
 Create in Public-1B
