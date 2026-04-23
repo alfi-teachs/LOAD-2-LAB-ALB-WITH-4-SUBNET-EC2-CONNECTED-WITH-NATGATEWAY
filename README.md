@@ -140,23 +140,39 @@ Allow HTTP (80) from anywhere
 # 🎯 Step 8: Target Group
 
 Name: tg-web
+
 Target type: Instance
+
 Protocol: HTTP
+
 Port: 80
+
 Health check path: /
 
 👉 Register:
 
 EC2 in Private-1A
+
 EC2 in Private-1B
+
 🔗 Step 9: Attach Target Group to ALB
+
 Listener: HTTP (80)
+
 Forward to: tg-web
-✅ Final Flow (Very Important)
+
+# ✅ Final Flow (Very Important)
+
 Internet → ALB
+
 ALB → Target Group
+
 Target Group → Private EC2
+
 Private EC2 → Internet (via NAT Gateway)
-🔍 Quick Validation
+
+# 🔍 Quick Validation
+
 Open ALB DNS in browser
+
 You should see responses from both EC2 instance
