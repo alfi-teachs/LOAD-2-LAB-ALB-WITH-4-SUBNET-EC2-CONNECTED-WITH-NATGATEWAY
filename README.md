@@ -111,6 +111,20 @@ One in Private-1A
 
 One in Private-1B
 
+advance setting 
+
+# user data
+```bash
+#!/bin/bash
+sudo yum install httpd -y
+
+sudo sysytemctl start httpd
+
+sudo systmectl enable httpd
+
+echo "aws website hosting 1 " > /var/www/html/index.html
+
+```
 # Important:
 
 No public IP
